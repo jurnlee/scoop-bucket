@@ -1,0 +1,25 @@
+{
+    "version": "1.0.0",
+    "homepage": "https://github.com/jurnlee/asshcli",
+    "description": "AI 可用的 SSH 通道，密码不进入 AI 上下文。单文件可执行，免 Python（附 SKILL.md 供 agent 技能接入）",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jurnlee/asshcli/releases/download/v1.0.0/asshcli-windows-x86_64.zip",
+            "hash": "cfec1dd514118222e0dcb8230b84799195a42c0e48cde86ae6a7fb40ebac2882"
+        }
+    },
+    "bin": "asshcli.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/jurnlee/asshcli/releases/download/v$version/asshcli-windows-x86_64.zip",
+                "hash": {
+                    "url": "https://github.com/jurnlee/asshcli/releases/download/v$version/asshcli-windows-x86_64.zip.sha256",
+                    "find": "([a-fA-F0-9]{64})"
+                }
+            }
+        }
+    }
+}
